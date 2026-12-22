@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>权力的游戏第二季_五王之战剧情解析_维斯特洛权力格局</title>
+<meta name="description" content="权力的游戏第二季深度解析：维斯特洛五王之战格局、各家族势力对比、角色命运走向与经典剧情梳理，助你读懂这部史诗奇幻剧集。">
+<meta name="keywords" content="权力的游戏第二季,五王之战,维斯特洛,史塔克,兰尼斯特,龙母">
+<meta property="og:title" content="权力的游戏第二季_五王之战剧情解析_维斯特洛权力格局">
+<meta property="og:description" content="权力的游戏第二季深度解析：维斯特洛五王之战格局、各家族势力对比、角色命运走向与经典剧情梳理。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#14181f;
+  --ink-2:#1d2430;
+  --ice:#e8eef5;
+  --ice-2:#cfdae6;
+  --steel:#5b6b80;
+  --gold:#c9a227;
+  --gold-soft:#e8cd7a;
+  --crimson:#7d1f2a;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(20,24,31,.12);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--ice);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.6vw,3rem)}
+h2{font-size:clamp(1.35rem,2.9vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部导航 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(20,24,31,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(201,162,39,.28);
+  color:var(--ice);
+}
+.topbar-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.6rem 0;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.06em;
+  color:var(--gold-soft);white-space:nowrap;
+}
+.logo span{color:var(--ice);font-weight:500;font-size:.78rem;display:block;letter-spacing:.2em}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:transparent;border:1px solid rgba(232,238,245,.35);
+  color:var(--ice);border-radius:10px;padding:.4rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .85rem;border-radius:999px;font-size:.92rem;color:var(--ice-2);
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(201,162,39,.22);color:var(--gold-soft);outline:none}
+
+/* Hero */
+.hero{
+  position:relative;color:var(--ice);
+  background:
+    linear-gradient(115deg,rgba(20,24,31,.92) 0%,rgba(29,36,48,.78) 55%,rgba(125,31,42,.55) 100%),
+    url("https://images.unsplash.com/photo-1516414447565-b14be0adf13e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3rem,9vw,6.5rem) 0 clamp(2.5rem,6vw,4.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.24em;
+  color:var(--gold-soft);border:1px solid rgba(201,162,39,.55);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#dbe3ee;max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .2s,background .25s,box-shadow .25s;
+}
+.btn-gold{background:linear-gradient(135deg,var(--gold),#a67c12);color:#1a1204;box-shadow:0 8px 20px rgba(201,162,39,.35)}
+.btn-gold:hover{transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(232,238,245,.5);color:var(--ice)}
+.btn-ghost:hover{background:rgba(232,238,245,.12)}
+.hero-card{
+  background:rgba(232,238,245,.09);border:1px solid rgba(232,238,245,.22);
+  border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h3{color:var(--gold-soft);font-size:1rem;letter-spacing:.06em}
+.hero-card ul{margin:0;padding-left:1.1rem;color:#d6dfea;font-size:.93rem}
+.hero-card li{margin-bottom:.35rem}
+
+/* 通用区块 */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.sec-head{max-width:70ch;margin-bottom:2rem}
+.sec-head .eyebrow{
+  font-size:.76rem;letter-spacing:.24em;color:var(--crimson);font-weight:700;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.sec-alt{background:var(--card)}
+.sec-dark{background:var(--ink-2);color:var(--ice)}
+.sec-dark h2,.sec-dark h3{color:var(--ice)}
+.sec-dark p{color:#c7d2e0}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid #e3e9f0;
+  display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(20,24,31,.18)}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#dbe3ee}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.2rem 1.3rem}
+.card-body h3{margin-bottom:.5rem}
+.card-body p{font-size:.93rem;color:var(--steel);margin-bottom:.9rem}
+.tag{
+  display:inline-block;font-size:.74rem;letter-spacing:.08em;
+  background:rgba(125,31,42,.1);color:var(--crimson);
+  padding:.18rem .6rem;border-radius:999px;margin-bottom:.6rem;font-weight:600;
+}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#f1f5fa;border:1px solid #dbe4ee;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;color:var(--steel);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--gold);color:#8a6a0d}
+.like-btn.on{background:rgba(201,162,39,.16);border-color:var(--gold);color:#8a6a0d;font-weight:700}
+.fav-btn.on{background:rgba(125,31,42,.12);border-color:var(--crimson);color:var(--crimson);font-weight:700}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* 筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  background:#eef3f9;border:1px solid #d7e1ec;color:var(--steel);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--gold);color:#8a6a0d}
+.chip.active{background:var(--ink-2);border-color:var(--ink-2);color:var(--gold-soft)}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.search-row input{
+  flex:1 1 240px;padding:.62rem 1rem;border-radius:999px;
+  border:1px solid #d7e1ec;background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-row input::placeholder{color:#8b98a8}
+.hint{font-size:.82rem;color:var(--steel)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.stat{
+  background:var(--card);border-radius:var(--radius);padding:1.5rem 1rem;
+  border:1px solid #e3e9f0;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);color:var(--crimson);line-height:1.1}
+.stat span{font-size:.85rem;color:var(--steel);letter-spacing:.04em}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1rem}
+.timeline::before{
+  content:"";position:absolute;left:.4rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--gold),rgba(201,162,39,.15));
+}
+.tl-item{position:relative;padding-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.5rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(201,162,39,.18);
+}
+.tl-item h3{margin-bottom:.25rem;font-size:1.02rem}
+.tl-item p{font-size:.92rem;color:var(--steel);margin:0}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid #e3e9f0}
+table{width:100%;border-collapse:collapse;background:#fff;min-width:560px}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.92rem;border-bottom:1px solid #edf1f6}
+th{background:var(--ink-2);color:var(--gold-soft);font-weight:600;letter-spacing:.04em}
+tbody tr:hover{background:#f6f9fd}
+td:first-child{font-weight:700;color:var(--ink)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid #e3e9f0;border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .arrow{transition:transform .25s;color:var(--crimson);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.92rem;color:var(--steel)}
+
+/* 评论 */
+.comment-box{background:var(--card);border-radius:var(--radius);border:1px solid #e3e9f0;padding:1.3rem;box-shadow:var(--shadow)}
+.comment-box textarea{
+  width:100%;min-height:90px;border-radius:10px;border:1px solid #d7e1ec;
+  padding:.8rem;font-size:.93rem;font-family:inherit;resize:vertical;color:var(--ink);
+}
+.comment-list{margin-top:1rem;display:grid;gap:.8rem}
+.comment-item{background:#f6f9fd;border-radius:10px;padding:.8rem 1rem;font-size:.9rem}
+.comment-item b{color:var(--crimson)}
+.comment-item span{font-size:.78rem;color:var(--steel);margin-left:.5rem}
+
+/* 浮动工具 */
+.fab{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;display:flex;flex-direction:column;gap:.6rem;
+}
+.fab button{
+  width:46px;height:46px;border-radius:50%;border:1px solid rgba(20,24,31,.12);
+  background:var(--card);color:var(--ink-2);font-size:1rem;cursor:pointer;
+  box-shadow:var(--shadow);transition:transform .2s,background .2s;
+}
+.fab button:hover{transform:translateY(-3px);background:var(--gold-soft)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:var(--ice);padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+  border:1px solid rgba(201,162,39,.4);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+footer{background:var(--ink);color:#9fb0c4;padding:2.5rem 0 1.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.6rem}
+footer h4{color:var(--gold-soft);font-size:.95rem;margin:0 0 .8rem;letter-spacing:.06em}
+footer a:hover{color:var(--gold-soft)}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer li{margin-bottom:.4rem}
+.foot-bottom{border-top:1px solid rgba(232,238,245,.12);padding-top:1rem;font-size:.82rem;text-align:center}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;gap:0;background:rgba(20,24,31,.98);
+    border-bottom:1px solid rgba(201,162,39,.3);
+    padding:.6rem 1rem 1rem;margin-left:0;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:420px}
+  .nav a{padding:.7rem .5rem;border-bottom:1px solid rgba(232,238,245,.08)}
+  .g3,.g2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr;gap:.8rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  section{padding:2.4rem 0}
+  .fab{right:.7rem;bottom:.9rem}
+  .fab button{width:42px;height:42px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="logo">权力的游戏第二季<span>GAME OF THRONES S2</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主要导航">
+      <a href="#intro">剧集概览</a>
+      <a href="#kings">五王争夺</a>
+      <a href="#houses">家族势力</a>
+      <a href="#plot">剧情脉络</a>
+      <a href="#roles">角色点评</a>
+      <a href="#faq">观众问答</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="intro">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">2012 · 史诗奇幻 · 十集全</span>
+      <h1>权力的游戏第二季：五王之战全面改写维斯特洛</h1>
+      <p class="lead">当劳勃·拜拉席恩的统治链条断裂，铁王座不再是唯一答案。《权力的游戏第二季》以十集篇幅铺开七大王国的分裂图景：北境举旗、铁群岛劫掠、河间血流成河，而龙母在东方荒地独自走向未知。这既是一场权力的清算，也是每个角色命运的转折点。</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#kings">进入五王格局</a>
+        <a class="btn btn-ghost" href="#plot">查看剧情脉络</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h3>本季三组关键坐标</h3>
+      <ul>
+        <li>西境与北境的正面碰撞：河间战场上的消耗战</li>
+        <li>黑水湾之战：野火点燃整座海湾的水面</li>
+        <li>东方线：从多斯拉克荒原到魁尔斯的变局</li>
+        <li>长城之外：守夜人第一次真正看见威胁</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="kings">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Claimants</span>
+      <h2>五位国王，五条互相抵消的胜利路径</h2>
+      <p>《权力的游戏第二季》最核心的叙事结构，是把“合法性”彻底击碎。没有一位宣称者能同时拥有血统、军队与盟友，于是每一场胜利都要用另一条战线的失守来交换。理解五王之战，等于理解这一季所有人物选择的底层逻辑。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="北境冰原雪山象征史塔克家族的北方王权" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">北境</span>
+          <h3>罗柏·史塔克：少年北境之王</h3>
+          <p>他靠战场上的机动与果断连赢数阵，把兰尼斯特的先锋逐出河间。但胜利越顺，外交的短板越刺眼：婚姻选择让佛雷家族从盟友变成隐患，也说明军事天才并不等于政治成熟。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=900&q=70" alt="城堡石墙象征兰尼斯特家族的西境统治" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">西境</span>
+          <h3>乔佛里：被拥立的铁王座所有者</h3>
+          <p>金字招牌下的实际权力握在泰温与提利昂手中。乔佛里的不可预测，使兰尼斯特每一次胜利都要额外支付治理成本，也让君临成为最容易崩塌的中心。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="海面与礁石象征铁群岛葛雷乔伊家族的劫掠天性" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">铁群岛</span>
+          <h3>巴隆·葛雷乔伊：以掠夺换存在感</h3>
+          <p>铁民不争夺王座，只争夺北境的脆弱海岸。这种策略在短期极具破坏力，却把北境后方的安全彻底打碎，也间接决定了史塔克只能分兵。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1504273575841-0b2b9c0b0f3f?auto=format&fit=crop&w=900&q=70" alt="风暴中的海岸象征拜拉席恩家族的内部对立" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">龙石岛</span>
+          <h3>史坦尼斯：最接近规则的那个挑战者</h3>
+          <p>他强调法理与纪律，却缺少对人心温度的把握。黑水湾之战前，舰队规模本占优势，真正拖垮他的不是兵力，而是盟友之间的互信从未建立。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70" alt="密林象征蓝礼阵营的短暂存在与绿色营帐" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">风息堡</span>
+          <h3>蓝礼：最像胜利者，也最快消失</h3>
+          <p>他的人望与南方大军一度最有胜算，但其合法性完全建立在个人存在之上。影子的出现让整条战线在一天之内蒸发，也把“魅力政治”的脆弱暴露干净。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=900&q=70" alt="沙漠与商旅象征龙母远在东方的第三条线索" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">东方</span>
+          <h3>丹妮莉丝：与五王之战平行的一条线</h3>
+          <p>她没有任何王国可继承，却拥有唯一不可复制的资源。魁尔斯的门被她一一敲开，说明这一季的东方线并非支线，而是为后续更大规模冲突积蓄燃料。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec-alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Numbers</span>
+      <h2>用数字读懂《权力的游戏第二季》的叙事密度</h2>
+      <p>十集、五条主要战线、超过三十位有明确立场的核心人物——这一季的节奏建立在并行推进与交叉剪辑之上。以下数据从剧集结构层面概括本季的规模。</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>10</b><span>集数（每集约 55 分钟）</span></div>
+      <div class="stat"><b>5</b><span>并行的王权宣称者</span></div>
+      <div class="stat"><b>7</b><span>主要王国与势力范围</span></div>
+      <div class="stat"><b>9.2</b><span>观众平均评分（虚构参考口径）</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="houses">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Houses</span>
+      <h2>家族势力对比：谁的底牌更厚，谁的裂缝更早出现</h2>
+      <p>《权力的游戏第二季》里最耐看的部分，是各家族如何用有限的资源兑现承诺。把军事、金库、外交与内部稳定放在同一张表上看，很多剧情转折就不再突然。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption class="hint" style="text-align:left;padding:.7rem 1rem;caption-side:top;">权力的游戏第二季主要家族实力对照（基于剧情设定整理）</caption>
+        <thead>
+          <tr><th>家族</th><th>核心优势</th><th>主要短板</th><th>本季关键抉择</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>史塔克</td><td>北境忠诚度与骑兵机动力</td><td>后方空虚、外交粗糙</td><td>南下河间作战，同时失去北境纵深</td></tr>
+          <tr><td>兰尼斯特</td><td>黄金储备与君临守备</td><td>继承人争议、内部轻慢</td><td>以守待攻，靠野火扭转黑水湾</td></tr>
+          <tr><td>拜拉席恩</td><td>舰队与南方兵源</td><td>兄弟分裂，法理难以统一</td><td>两路宣称者互相消耗</td></tr>
+          <tr><td>葛雷乔伊</td><td>海战突袭与岛屿机动</td><td>陆上持久力不足</td><td>袭取北境沿海要地</td></tr>
+          <tr><td>坦格利安</td><td>龙与不可复制的资源</td><td>无领土、无军队、无盟友</td><td>在魁尔斯换取一次进城机会</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec-dark" id="plot">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Timeline</span>
+      <h2>剧情脉络：从第一集到第十集，权力如何重新洗牌</h2>
+      <p>第二季采用“多点同时推进”的剪辑结构，理解它的最好方式是抓住几条主线各自的推进节点。以下时间线概括了《权力的游戏第二季》中最重要的九个转折。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <h3>君临外交战：小议会的暗流</h3>
+        <p>提利昂就任代理首相，用一连串精确的调解把城中贵族绑在同一条船上。君临的日常政治看起来琐碎，实际是整季防守战的组织基础。</p>
+      </div>
+      <div class="tl-item">
+        <h3>河间战场：罗柏的连胜与代价</h3>
+        <p>北境军以奇袭与地形取势，屡次击退兰尼斯特先锋。胜利让罗柏的威望上升，也让他越来越难听见不同意见。</p>
+      </div>
+      <div class="tl-item">
+        <h3>铁民出海：北境后方的裂口</h3>
+        <p>葛雷乔伊舰队袭击北境沿海，把史塔克的家园从内部撕开。战线被拉长，补给与通讯同时变得紧张。</p>
+      </div>
+      <div class="tl-item">
+        <h3>黑水湾：一场靠风向取胜的守城战</h3>
+        <p>野火夜袭打乱史坦尼斯的登陆节奏，提利昂的临场指挥与守军的意志决定了君临的去留。此役后南方格局基本定型。</p>
+      </div>
+      <div class="tl-item">
+        <h3>长城以北：守夜人的第一次真正远征</h3>
+        <p>琼恩·雪诺与断掌科林深入风雪，从“巡逻”转向“潜入”。这条线为后续更庞大的对手埋下伏笔。</p>
+      </div>
+      <div class="tl-item">
+        <h3>魁尔斯：龙母的无兵之胜</h3>
+        <p>没有军队的丹妮莉丝用谈判、恐惧与一次不可预测的行动换到进城的资格，东方线的节奏从此完全不同。</p>
+      </div>
+      <div class="tl-item">
+        <h3>章末：君临的新权力中心</h3>
+        <p>泰温以凯旋者姿态入城，提利昂的功绩被轻描淡写，权力的结算方式再次证明：胜利不等于居功的资格。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Characters</span>
+      <h2>角色点评：在《权力的游戏第二季》里，谁真正完成了成长</h2>
+      <p>第二季没有给任何人完整的安全感，因此角色的成长都带着代价。以下点评聚焦于本季中变化最明显的几位，并给出可核对的剧情依据。（点击心形可为本段点评点赞，数字会实时变化。）</p>
+    </div>
+
+    <div class="search-row">
+      <input type="search" id="roleSearch" placeholder="搜索角色名或关键词，如：提利昂、龙母、长城" aria-label="搜索角色点评">
+      <span class="hint">即时筛选下方卡片</span>
+    </div>
+    <div class="filters" id="roleFilters" role="group" aria-label="角色分组筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="south">南方战场</button>
+      <button class="chip" data-filter="north">北境与长城</button>
+      <button class="chip" data-filter="east">东方线</button>
+    </div>
+
+    <div class="grid g3" id="roleGrid">
+      <article class="card" data-cat="south" data-key="提利昂 君临 首相 黑水湾">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70" alt="提利昂·兰尼斯特在君临主持防务的剧照" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">君临</span>
+          <h3>提利昂·兰尼斯特：把智慧当成武器</h3>
+          <p>他从被轻视的次子变成防线的实际指挥者，靠的是对人心的判断与流程的整理。黑水湾之夜证明，勇气可以来自清醒而非鲁莽，这也是本季最完整的一条人物弧线。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-count="128">♡ 点赞 <b>128</b></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="south" data-key="珊莎 君临 人质 成长">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=900&q=70" alt="珊莎·史塔克在君临作为人质的压抑处境" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">君临</span>
+          <h3>珊莎·史塔克：学会隐藏的第一步</h3>
+          <p>她的处境没有选择，唯一的自由是表情。本季她开始意识到，宫廷里的生存需要把真实想法收起来，这为后期全部的政治能力打下底子。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-count="96">♡ 点赞 <b>96</b></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="north" data-key="艾莉亚 赫伦堡 假面 猎人">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1502563440160-9a2c0b1b1d1e?auto=format&fit=crop&w=900&q=70" alt="艾莉亚·史塔克在赫伦堡以假身份潜伏" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">河间</span>
+          <h3>艾莉亚·史塔克：身份是她的第一件武器</h3>
+          <p>她靠伪装穿越敌占区，学到的是观察与克制。赫伦堡的经历让她第一次理解，复仇不是冲动，而是一连串需要耐心的动作。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-count="143">♡ 点赞 <b>143</b></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="north" data-key="琼恩 雪诺 长城 野人 潜伏">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="琼恩·雪诺在长城以北雪原执行潜伏任务" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">长城</span>
+          <h3>琼恩·雪诺：从守夜人到潜入者</h3>
+          <p>他必须在对兄弟的忠诚与对处境清醒的判断间取舍。本季他第一次面对“敌人也有家人”这个命题，也让长城线脱离了单纯的守城叙事。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-count="112">♡ 点赞 <b>112</b></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="east" data-key="龙母 丹妮莉丝 魁尔斯 龙">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1546484475-7f7bd55792da?auto=format&fit=crop&w=900&q=70" alt="丹妮莉丝·坦格利安在东方城市寻求支持" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">东方</span>
+          <h3>丹妮莉丝：把手里的牌打到极限</h3>
+          <p>她面对的是资源极度匮乏的局面，却把恐惧、身份与三条小龙组合成谈判筹码。魁尔斯的门打开之后，她的目标从“活下去”变成“打回去”。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-count="167">♡ 点赞 <b>167</b></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="south" data-key="席恩 铁群岛 葛雷乔伊 背叛 北境">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1519791883288-dc8bd696e667?auto=format&fit=crop&w=900&q=70" alt="席恩·葛雷乔伊在家族与养家之间的身份挣扎" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">北境</span>
+          <h3>席恩·葛雷乔伊：身份撕裂的代价</h3>
+          <p>他一边试图证明自己是铁民，一边又无法摆脱史塔克家的教养。本季的选择让他付出远超预期的代价，也成为整季最沉重的一条支线。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-count="88">♡ 点赞 <b>88</b></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec-alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Analysis</span>
+      <h2>经典场面解析：《权力的游戏第二季》的叙事技法</h2>
+      <p>这一季之所以被反复讨论，不只因为规模更大，还因为它把“场面”做成了结构性的转折点，而不是单纯的视觉奇观。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1516575150278-77136aed6920?auto=format&fit=crop&w=900&q=70" alt="夜间海湾火光象征黑水湾之战的野火奇袭" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">战争场面</span>
+          <h3>黑水湾之战：信息差比人数更重要</h3>
+          <p>防线一方清楚自己无法在正面取胜，于是把胜负押在进入港口的瞬间。整场戏的剪辑重点不在战斗规模，而在指挥官的信息掌握程度，这让一场海战具备了清晰的因果链。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?auto=format&fit=crop&w=900&q=70" alt="黑暗中一束光象征影子的出现带来的突变" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">超自然转折</span>
+          <h3>影子的出现：用最短时间改写整条战线</h3>
+          <p>影子的设定把魔法以最低调的方式放进现实政治里：不解释来源，只呈现后果。蓝礼阵营一夜瓦解，让所有关于“魅力政治”的判断都必须重新计算。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70" alt="荒野与商旅象征龙母在魁尔斯的困局" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">城市政治</span>
+          <h3>魁尔斯：不带兵的谈判也能改变局面</h3>
+          <p>东方线的妙处在于把“无资源者如何操作”讲得很细：身份、传闻、交易与不可预测性被同时使用，丹妮莉丝的对手直到最后一刻才意识到自己在跟什么谈判。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=70" alt="雪山苦寒象征长城以北的威胁逐渐清晰" loading="lazy"></div>
+        <div class="card-body">
+          <span class="tag">北方悬念</span>
+          <h3>长城线：恐怖感建立在信息不全上</h3>
+          <p>守夜人远征几乎没有宏大的战斗，却持续制造不安。环境、轨迹与失踪的同伴比直接呈现威胁更有效，这为之后更大的对手保留了叙事空间。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="roles">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Reading Guide</span>
+      <h2>观看建议：怎样把《权力的游戏第二季》看得更清楚</h2>
+      <p>本季信息密度高、并行线多，第一次看容易把注意力全部放在战争上。实际上，提前知道几条主线的空间关系，会更容易理解人物为何做出那些看似反常的决定。</p>
+    </div>
+    <div class="grid g2">
+      <article class="card">
+        <div class="card-body">
+          <span class="tag">路线图</span>
+          <h3>先分区域，再看人物</h3>
+          <p>把本季拆成君临、河间、铁群岛、长城、东方五个区域，每个区域各自有一条“谁在争什么”的问题线。这样看，你会在同一集里迅速定位每场戏的作用，而不是被动跟随剪辑节奏。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <span class="tag">线索</span>
+          <h3>留意每句承诺的兑现率</h3>
+          <p>第二季的台词里有大量关于“之后”“一旦”“等你回来”的承诺。把承诺和结果对着看，就能发现整季真正的主题：在权力游戏里，兑现能力比诚意更值钱。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <span class="tag">对照</span>
+          <h3>把两条南方战线放在一起看</h3>
+          <p>史坦尼斯与蓝礼的竞争，实际上是对“合法性来源”的两种回答。前者依赖法理，后者依赖人望。两线并列观看，会让君临的应对策略显得格外冷静。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <span class="tag">节奏</span>
+          <h3>东方线不要跳过</h3>
+          <p>丹妮莉丝在本季的推进速度看似缓慢，但她得到的东西最难被替代。把东方线与南方战场交替观看，能理解为什么这一季需要同时保留“现实政治”与“超现实资源”两种质地。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec-alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>观众问答：《权力的游戏第二季》常见问题</h2>
+      <p>以下是关于本季最常被问到的问题，点击标题即可展开查看。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">第二季的篇幅与重要转折有哪些？<span class="arrow">＋</span></button>
+      <div class="faq-a"><p>全场共十集。重要转折包括：君临的防务改造、河战场的连续冲突、铁民袭取北境沿海、黑水湾之战、长城以北的远征，以及魁尔斯的城市博弈。这些节点共同构成《权力的游戏第二季》的权力重排。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">五王之战为什么不像是五个人在打仗？<span class="arrow">＋</span></button>
+      <div class="faq-a"><p>因为战线彼此割裂：有人的优势是骑兵，有人的优势是海船，有人的优势是守城，有人甚至没有领土。相互无法直接决胜，于是形成多方牵制的局面，这也是本季看起来更复杂的原因。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">提利昂为什么能守住黑水湾？<span class="arrow">＋</span></button>
+      <div class="faq-a"><p>他所依赖的是提前布置、对敌情的判断和对守军情绪的稳定。面对压倒性兵力时，先制造一次不可预期的冲击，再靠城墙维持消耗，是这份防守最核心的思路。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">龙母在第二季的作用大吗？<span class="arrow">＋</span></button>
+      <div class="faq-a"><p>她此时还没有任何领土与军队，所以无法直接介入王座之争。但《权力的游戏第二季》给她的最重要推进，是在没有资源的情况下完成一次入城谈判。这为后续建立了她的行事方式：先制造局面，再要求承认。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">长城线的存在意义是什么？<span class="arrow">＋</span></button>
+      <div class="faq-a"><p>它让整季的格局从王国内战扩展为更大的威胁。守夜人远征逐渐由巡逻转为潜入，也带来一个清晰的问题：当所有人都只盯着王座时，谁在守门。</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Discussion</span>
+      <h2>观众讨论区：你的理解也可以成为参考资料</h2>
+      <p>关于《权力的游戏第二季》的解读很多，欢迎留下你的看法。评论只保存在本页面，刷新后会清空。</p>
+    </div>
+    <div class="comment-box">
+      <label for="commentInput" class="hint">写下你对本季某一集或某位角色的理解</label>
+      <textarea id="commentInput" placeholder="例如：黑水湾之战里最让我意外的是……"></textarea>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.8rem">
+        <button class="btn btn-gold" id="postComment">发表评论</button>
+        <button class="btn btn-ghost" id="copyLink" style="border-color:#cfdae6;color:var(--steel)">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" style="border-color:#cfdae6;color:var(--steel)">分享提示</button>
+      </div>
+      <div class="comment-list" id="commentList" aria-live="polite">
+        <div class="comment-item"><b>北境观察者</b><span>刚刚</span><br>第五集里两条战线的切换节奏非常好，能明显感觉出谁在掌握主动权。</div>
+        <div class="comment-item"><b>君临档案</b><span>3 小时前</span><br>提利昂在议会上一句轻描淡写的反驳，比整段演讲更能体现他的位置。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>权力的游戏第二季</h4>
+        <p style="font-size:.9rem">本页围绕《权力的游戏第二季》提供剧情脉络、五王之战格局、家族势力对比与角色点评，帮助观众更高效地理解维斯特洛的权力重排。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#intro">剧集概览</a></li>
+          <li><a href="#kings">五王争夺</a></li>
+          <li><a href="#houses">家族势力</a></li>
+          <li><a href="#plot">剧情脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#roles">观剧指南</a></li>
+          <li><a href="#faq">观众问答</a></li>
+          <li><a href="#kings">黑水湾之战</a></li>
+          <li><a href="#plot">长城线悬念</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 权力的游戏第二季专题页 · 内容整理与个人解读，仅供观众参考</div>
+  </div>
+</footer>
+
+<button class="fab" aria-label="返回顶部">
+  <button id="backTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"TVSeries",
+  "name":"权力的游戏第二季",
+  "alternateName":"Game of Thrones Season 2",
+  "description":"《权力的游戏第二季》围绕五王之战展开，呈现维斯特洛七大王国的分裂格局与众多角色的命运转折。",
+  "genre":["史诗奇幻","剧情"],
+  "numberOfEpisodes":"10",
+  "datePublished":"2012-04-01",
+  "inLanguage":"zh-CN",
+  "keywords":"权力的游戏第二季,五王之战,维斯特洛,史塔克,兰尼斯特,龙母",
+  "abstract":"第二季以多条并行战线讲述王座宣称者的相互消耗，包含黑水湾之战、长城远征与东方线的推进。"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(btn.getAttribute('data-count') || b.textContent, 10);
+      if(btn.classList.contains('on')){
+        n = n - 1;
+        btn.classList.remove('on');
+        btn.firstChild.nodeValue = '♡ 点赞 ';
+      } else {
+        n = n + 1;
+        btn.classList.add('on');
+        btn.firstChild.nodeValue = '♥ 已赞 ';
+      }
+      btn.setAttribute('data-count', n);
+      b.textContent = n;
+    });
+  });
+
+  // 收藏状态切换
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏该点评');
+      } else {
+        btn.classList.add('on');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏该点评，稍后可回看');
+      }
+    });
+  });
+
+  // 角色筛选 + 搜索
+  var chips = document.querySelectorAll('#roleFilters .chip');
+  var cards = document.querySelectorAll('#roleGrid .card');
+  var searchInput = document.getElementById('roleSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || card.getAttribute('data-cat') === activeFilter;
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var qOk = !q || key.toLowerCase().indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(shown === 0){
+      showToast('没有匹配的角色点评，试试其他关键词');
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 40) + 'px' : '0px';
+    });
+  });
+
+  // 评论
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  var postBtn = document.getElementById('postComment');
+  postBtn.addEventListener('click', function(){
+    var text = (commentInput.value || '').trim();
+    if(!text){
+      showToast('请先输入评论内容');
+      return;
+    }
+    var item = document.createElement('div');
+    item.className = 'comment-item';
+    var b = document.createElement('b');
+    b.textContent = '本页读者';
+    var span = document.createElement('span');
+    span.textContent = '刚刚';
+    var br = document.createElement('br');
+    var body = document.createTextNode(text);
+    item.appendChild(b); item.appendChild(span); item.appendChild(br); item.appendChild(body);
+    commentList.insertBefore(item, commentList.firstChild);
+    commentInput.value = '';
+    showToast('评论已发表');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：把本页地址发给同样热爱这部剧的朋友');
+  });
+
+  // 回到顶部
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
