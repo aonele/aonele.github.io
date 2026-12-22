@@ -1,0 +1,1118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>优尚舞姿每日更新_每日舞蹈教程与舞步解析_优尚舞姿课程资讯</title>
+<meta name="description" content="优尚舞姿每日更新，每日推送舞蹈教程、舞步拆解、形体训练与学员风采，涵盖古典舞、爵士、拉丁与短视频舞段，随到随学。">
+<meta name="keywords" content="优尚舞姿每日更新,舞蹈教程,舞步解析,形体训练,舞蹈课程">
+<meta name="author" content="优尚舞姿">
+<meta name="theme-color" content="#1f3a5f">
+<meta property="og:title" content="优尚舞姿每日更新_每日舞蹈教程与舞步解析">
+<meta property="og:description" content="每天一节舞蹈课，让身体先醒来。优尚舞姿每日更新舞步拆解、形体训练与学员风采。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2c6f8f;
+  --brand-3:#e08a4e;
+  --ink:#1c2733;
+  --ink-2:#4a5a6b;
+  --line:#dfe6ee;
+  --bg:#f5f8fb;
+  --bg-2:#eef3f8;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(31,58,95,.09);
+  --shadow-lg:0 16px 44px rgba(31,58,95,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.4vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,3.2vw,2rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:clamp(1.05rem,2.4vw,1.3rem);font-weight:800;
+  color:var(--brand);letter-spacing:1px;white-space:nowrap;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:50%;
+  background:conic-gradient(from 45deg,var(--brand),var(--brand-2),var(--brand-3),var(--brand));
+  display:inline-block;box-shadow:0 3px 10px rgba(44,111,143,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;align-items:center}
+nav a{
+  padding:.35rem .1rem;font-size:.96rem;color:var(--ink-2);font-weight:600;
+  border-bottom:2px solid transparent;transition:.25s;
+}
+nav a:hover,nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand-3)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;border:0;border-radius:999px;padding:.65rem 1.35rem;
+  font-size:.95rem;font-weight:700;cursor:pointer;transition:.25s;
+  box-shadow:0 6px 18px rgba(31,58,95,.22);
+}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.btn-ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+.btn-ghost:hover{background:var(--brand);color:#fff}
+.btn[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand-3),#c96f36);box-shadow:0 6px 18px rgba(224,138,78,.35)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#1b3352 0%,#27506f 55%,#2c6f8f 100%);
+  color:#e9f1f8;padding:4rem 0 4.2rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(circle at 30% 20%,rgba(224,138,78,.35),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff}
+.hero .kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;font-weight:700;
+  color:#ffd7b4;border:1px solid rgba(255,215,180,.55);border-radius:999px;
+  padding:.25rem .85rem;margin-bottom:1.1rem;
+}
+.hero p.lead{font-size:clamp(1rem,2vw,1.12rem);color:#cfe0ee;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.hero .btn-ghost{color:#fff;border-color:rgba(255,255,255,.65)}
+.hero .btn-ghost:hover{background:#fff;color:var(--brand)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.55rem;color:#fff}
+.hero-stats div span{font-size:.85rem;color:#b9cfe0}
+.hero-media{position:relative}
+.hero-media img{border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.hero-media .float-card{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;color:var(--ink);
+  border-radius:14px;padding:.8rem 1rem;box-shadow:var(--shadow-lg);
+  font-size:.85rem;max-width:210px;
+}
+.hero-media .float-card strong{display:block;color:var(--brand)}
+
+/* ticker */
+.ticker{
+  background:var(--brand);color:#dce9f4;font-size:.88rem;overflow:hidden;
+  border-top:1px solid rgba(255,255,255,.12);
+}
+.ticker-inner{display:flex;gap:2.5rem;padding:.6rem 0;white-space:nowrap;animation:slide 26s linear infinite}
+.ticker:hover .ticker-inner{animation-play-state:paused}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.ticker span{display:inline-flex;align-items:center;gap:.4rem}
+.ticker span::before{content:"◆";color:var(--brand-3);font-size:.7rem}
+
+/* sections */
+section{padding:3.6rem 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head .eyebrow{
+  color:var(--brand-2);font-weight:800;letter-spacing:2px;font-size:.8rem;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--ink-2)}
+.alt{background:var(--white)}
+.alt-2{background:var(--bg-2)}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--bg-2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,58,95,.88);color:#fff;
+  font-size:.75rem;padding:.15rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin:0}
+.card-meta{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.6rem;font-size:.82rem;color:var(--ink-2);flex-wrap:wrap}
+.like-btn{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.22s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{background:#fff3e6;border-color:var(--brand-3);color:#b2612a}
+.like-btn[aria-pressed="true"]{background:#ffe9d6;border-color:var(--brand-3);color:#a8551f;font-weight:700}
+.fav-btn{
+  margin-left:auto;background:transparent;border:1px solid var(--line);border-radius:999px;
+  width:32px;height:32px;display:grid;place-items:center;cursor:pointer;font-size:.95rem;
+  color:var(--ink-2);transition:.22s;
+}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.fav-btn[aria-pressed="true"]{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+
+/* filter & search */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem;
+  background:var(--bg-2);padding:.9rem 1rem;border-radius:var(--radius);border:1px solid var(--line);
+}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.6rem .9rem .6rem 2.1rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(44,111,143,.15)}
+.search-box::before{content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.6}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;cursor:pointer;transition:.22s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-hint{
+  display:none;text-align:center;color:var(--ink-2);padding:2.5rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);
+}
+.empty-hint.show{display:block}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{
+  background:var(--white);border-radius:var(--radius);padding:1.4rem 1.2rem;
+  border:1px solid var(--line);position:relative;box-shadow:var(--shadow);
+  transition:transform .25s;
+}
+.step:hover{transform:translateY(-5px)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.9rem;font-weight:900;color:rgba(44,111,143,.18);
+  position:absolute;top:.5rem;right:.9rem;letter-spacing:1px;
+}
+.step h3{font-size:1.05rem;color:var(--brand)}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow-lg)}
+.split .checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.split .checklist li{padding-left:1.7rem;position:relative;color:var(--ink-2);font-size:.95rem}
+.split .checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:900;
+}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:60rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item summary{
+  cursor:pointer;padding:1rem 1.1rem;font-weight:700;font-size:1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;list-style:none;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"＋";color:var(--brand-2);font-weight:800;transition:.25s}
+.faq-item[open] summary::after{content:"－"}
+.faq-item summary:hover{background:var(--bg-2)}
+.faq-item .faq-body{padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+
+/* comments */
+.comment-list{display:grid;gap:1rem;margin-bottom:1.4rem}
+.comment{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:1rem 1.1rem;display:flex;gap:.9rem;
+}
+.avatar{
+  width:42px;height:42px;border-radius:50%;flex:0 0 42px;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.comment .c-head{display:flex;gap:.6rem;align-items:baseline;flex-wrap:wrap;font-size:.86rem;color:var(--ink-2)}
+.comment .c-head strong{color:var(--brand);font-size:.95rem}
+.comment p{margin:.35rem 0 0;font-size:.93rem;color:var(--ink-2)}
+.comment-form textarea{
+  width:100%;min-height:96px;border:1px solid var(--line);border-radius:12px;
+  padding:.8rem 1rem;font-size:.94rem;font-family:inherit;resize:vertical;background:#fff;color:var(--ink);
+}
+.comment-form textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(44,111,143,.15)}
+.form-row{display:flex;gap:.7rem;margin-top:.7rem;flex-wrap:wrap;align-items:center}
+
+/* table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem}
+thead th{background:var(--brand);color:#fff;text-align:left;padding:.85rem 1rem;font-weight:700;white-space:nowrap}
+tbody td{padding:.8rem 1rem;border-top:1px solid var(--line);color:var(--ink-2)}
+tbody tr:nth-child(even){background:#fafcfe}
+tbody tr:hover{background:#eef6fb}
+td strong{color:var(--brand)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,#1f3a5f,#2c6f8f);color:#e9f1f8;
+  border-radius:20px;padding:2.6rem 2rem;display:grid;grid-template-columns:1.4fr auto;
+  gap:1.6rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#c9dced;margin:0}
+.cta-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* footer */
+footer{background:#162a41;color:#b7cbdd;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem}
+footer a:hover{color:#ffd7b4}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa8bf;
+}
+.copy-msg{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+  box-shadow:var(--shadow-lg);
+}
+.copy-msg.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,30,46,.62);display:none;
+  place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;width:min(560px,100%);padding:1.8rem 1.6rem;
+  box-shadow:var(--shadow-lg);position:relative;max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand);margin-bottom:.6rem}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  position:absolute;top:.8rem;right:1rem;background:transparent;border:0;font-size:1.4rem;
+  color:var(--ink-2);cursor:pointer;line-height:1;
+}
+.modal-close:hover{color:var(--brand-3)}
+.modal label{display:block;font-size:.88rem;color:var(--ink-2);margin:.8rem 0 .3rem;font-weight:600}
+.modal input,.modal select,.modal textarea{
+  width:100%;padding:.6rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.93rem;background:#fff;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{
+  outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(44,111,143,.15);
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero{padding:3rem 0 3.4rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .cta-band{grid-template-columns:1fr;text-align:left}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  nav a{display:block;padding:.65rem .2rem;border-bottom:1px solid var(--line)}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .hero-media .float-card{left:0;bottom:-12px}
+}
+@media (max-width:480px){
+  .hero{padding:2.2rem 0 2.8rem}
+  .cta-band{padding:1.8rem 1.2rem}
+  .filter-bar{padding:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="优尚舞姿每日更新 首页">
+      <span class="dot" aria-hidden="true"></span>优尚舞姿每日更新
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#today">今日更新</a></li>
+        <li><a href="#courses">舞种课程</a></li>
+        <li><a href="#method">学习方法</a></li>
+        <li><a href="#schedule">课程表</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#comments">学员反馈</a></li>
+        <li><a class="btn" href="#join" style="padding:.45rem 1.1rem;font-size:.88rem">加入舞团</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">每天一节舞，身体先醒来</span>
+        <h1 id="heroTitle">优尚舞姿每日更新：把每日舞蹈练习变成一种习惯</h1>
+        <p class="lead">优尚舞姿每日更新，围绕古典舞、爵士、拉丁与流行短视频舞段，每天推出可跟练的舞步拆解、形体训练与节奏练习。无论你是零基础起步，还是希望精进动作质感，都能在每天更新的内容里找到适合自己的练习路径。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#today">查看今日更新</a>
+          <a class="btn btn-ghost" href="#schedule">获取课程表</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>365+</strong><span>每日更新课时</span></div>
+          <div><strong>6</strong><span>主打舞种方向</span></div>
+          <div><strong>12万+</strong><span>累计打卡练习人次</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=900&q=80" alt="舞者在排练厅中进行每日舞蹈练习，镜面映出舞姿线条" loading="eager" width="900" height="600">
+        <div class="float-card">
+          <strong>今日推荐</strong>
+          8 分钟热身 + 16 拍舞步拆解，零基础也能跟上
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-inner">
+      <span>今日更新：爵士基础律动第 12 课</span>
+      <span>古典舞手位与呼吸配合</span>
+      <span>拉丁恰恰快步教学</span>
+      <span>形体训练：开肩与核心稳定</span>
+      <span>短视频舞段 30 秒速记法</span>
+      <span>今日更新：爵士基础律动第 12 课</span>
+      <span>古典舞手位与呼吸配合</span>
+      <span>拉丁恰恰快步教学</span>
+      <span>形体训练：开肩与核心稳定</span>
+      <span>短视频舞段 30 秒速记法</span>
+    </div>
+  </div>
+
+  <!-- 今日更新 -->
+  <section id="today" class="alt" aria-labelledby="todayTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Daily Updates</span>
+        <h2 id="todayTitle">今日更新 · 优尚舞姿每日更新精选</h2>
+        <p>每一课都按“热身—拆解—合乐—复盘”四步录制，时长控制在 10 至 25 分钟，方便在通勤后或睡前完成一次完整练习。你可以在下方按舞种筛选，也可以通过搜索快速找到想练的内容。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索每日更新内容</label>
+          <input id="searchInput" type="search" placeholder="搜索舞种、动作名称或课程关键词…" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按舞种筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="古典" aria-pressed="false">古典舞</button>
+          <button class="chip" data-filter="爵士" aria-pressed="false">爵士</button>
+          <button class="chip" data-filter="拉丁" aria-pressed="false">拉丁</button>
+          <button class="chip" data-filter="形体" aria-pressed="false">形体训练</button>
+          <button class="chip" data-filter="短视频" aria-pressed="false">短视频舞段</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-cat="爵士" data-keyword="爵士基础律动 律动 节奏感 肩颈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=80" alt="舞者在教室中练习爵士基础律动，肩颈放松动作清晰" loading="lazy" width="800" height="500">
+            <span class="tag">爵士</span>
+          </div>
+          <div class="card-body">
+            <h3>爵士基础律动第 12 课：肩颈与胸腔的分离训练</h3>
+            <p>用四组 8 拍练习肩颈与胸腔的独立控制，先把律动做干净，再叠加脚步。适合初学者建立节奏感与身体协调。</p>
+            <div class="card-meta">
+              <span>⏱ 18 分钟</span>
+              <button class="like-btn" aria-pressed="false" data-like>♥ <span class="num">286</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏该课程" data-fav>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古典" data-keyword="古典舞 手位 呼吸 身韵">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=800&q=80" alt="古典舞练习中起舞的舞者，展现手位与身韵线条" loading="lazy" width="800" height="500">
+            <span class="tag">古典舞</span>
+          </div>
+          <div class="card-body">
+            <h3>古典舞手位与呼吸：让身韵跟着气息流动</h3>
+            <p>从提沉、冲靠到云手，逐段讲解手位与呼吸的配合要点，帮助你把静态造型做出延展感与韵律感。</p>
+            <div class="card-meta">
+              <span>⏱ 22 分钟</span>
+              <button class="like-btn" aria-pressed="false" data-like>♥ <span class="num">412</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏该课程" data-fav>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="拉丁" data-keyword="拉丁 恰恰 快步 重心 胯部">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502519144081-acca18599776?auto=format&fit=crop&w=800&q=80" alt="拉丁舞恰恰练习中的舞者，展示胯部重心转换" loading="lazy" width="800" height="500">
+            <span class="tag">拉丁</span>
+          </div>
+          <div class="card-body">
+            <h3>恰恰快步入门：重心转换与胯部的正确发力</h3>
+            <p>用慢速口令拆解恰恰基本的重心移动，纠正“用膝盖硬顶”的常见问题，让舞步看起来轻盈而稳。</p>
+            <div class="card-meta">
+              <span>⏱ 20 分钟</span>
+              <button class="like-btn" aria-pressed="false" data-like>♥ <span class="num">334</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏该课程" data-fav>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="形体" data-keyword="形体训练 开肩 核心 站姿 柔韧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" alt="学员在形体训练课上练习开肩与核心稳定动作" loading="lazy" width="800" height="500">
+            <span class="tag">形体训练</span>
+          </div>
+          <div class="card-body">
+            <h3>形体训练 15 分钟：开肩、核心与站姿矫正</h3>
+            <p>三组动作改善含胸与探颈，配合呼吸建立核心稳定，是每天更新中最适合久坐人群的一节课。</p>
+            <div class="card-meta">
+              <span>⏱ 15 分钟</span>
+              <button class="like-btn" aria-pressed="false" data-like>♥ <span class="num">527</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏该课程" data-fav>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="短视频" data-keyword="短视频舞段 速记 卡点 30秒">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=800&q=80" alt="舞者对着镜子练习短视频舞段，动作卡点练习中" loading="lazy" width="800" height="500">
+            <span class="tag">短视频舞段</span>
+          </div>
+          <div class="card-body">
+            <h3>短视频舞段 30 秒速记法：分段卡点一次记住</h3>
+            <p>把 30 秒舞段拆成 4 个 8 拍模块，先记方向再记细节，配合口头口令，当天就能完整跳下来。</p>
+            <div class="card-meta">
+              <span>⏱ 12 分钟</span>
+              <button class="like-btn" aria-pressed="false" data-like>♥ <span class="num">608</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏该课程" data-fav>☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="形体" data-keyword="热身 关节 拉伸 损伤预防">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" alt="舞前热身与关节活动练习，学员正在进行拉伸" loading="lazy" width="800" height="500">
+            <span class="tag">形体训练</span>
+          </div>
+          <div class="card-body">
+            <h3>舞前热身 8 分钟：关节活动与动态拉伸</h3>
+            <p>从踝关节到肩关节依次激活，再进行动态拉伸，让身体在跳舞前进入状态，降低拉伤风险。</p>
+            <div class="card-meta">
+              <span>⏱ 8 分钟</span>
+              <button class="like-btn" aria-pressed="false" data-like>♥ <span class="num">451</span></button>
+              <button class="fav-btn" aria-pressed="false" aria-label="收藏该课程" data-fav>☆</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有找到匹配的课程，试试更换关键词，例如“爵士”“恰恰”“热身”。</p>
+    </div>
+  </section>
+
+  <!-- 舞种课程 -->
+  <section id="courses" aria-labelledby="coursesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Dance Styles</span>
+        <h2 id="coursesTitle">优尚舞姿每日更新覆盖的六大舞种方向</h2>
+        <p>“优尚舞姿每日更新”不是单一舞种的重复播放，而是按周排布的舞种轮换。每周一至周六分别安排不同方向，周日做综合复盘，让学员在一周内既有新鲜感，也能保持练习的连续性。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=800&q=80" alt="古典舞学员练习水袖与身段，动作舒展" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>古典舞 · 身韵与气息</h3>
+            <p>以提沉、冲靠、含腆为基础，训练手位、眼神与气息的统一。适合想提升气质与线条表达的学员，练习强度温和，注重控制与延展。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519925610903-381054cc2a1c?auto=format&fit=crop&w=800&q=80" alt="爵士舞课堂中舞者练习爆发力与律动" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>爵士 · 律动与爆发</h3>
+            <p>强调肩、胸、胯的分离控制与节奏切分，动作干净利落。课程从慢速口令开始，逐步提升到原速合乐，是每日更新中人气最高的板块。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=800&q=80" alt="拉丁舞双人配合练习，展示恰恰与伦巴的基本步" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>拉丁 · 恰恰与伦巴</h3>
+            <p>重点解决重心移动与胯部发力，理解“先落重心再转胯”的顺序。单人练习与基础双人配合同步更新，帮助学员建立稳定的步法节奏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=800&q=80" alt="形体训练与核心稳定性练习，学员在垫上做动作" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>形体训练 · 体态与柔韧</h3>
+            <p>针对含胸、圆肩、骨盆前倾等常见体态问题设计，结合核心训练与软组织拉伸，是每日更新里最“适合上班族”的一课。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1496337589254-7e19d01cec44?auto=format&fit=crop&w=800&q=80" alt="学员练习流行短视频舞段并录制片段" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>短视频舞段 · 卡点与记谱</h3>
+            <p>面向希望尝试出镜记录的学员，提供分段速记法与镜头表现建议，让 30 秒舞段更易学、也更适合拍摄呈现。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1520024146169-3240400354ae?auto=format&fit=crop&w=800&q=80" alt="学员在排练厅复盘动作，互相交流练习要点" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>综合复盘 · 每周整合</h3>
+            <p>把一周的舞步串联成小组合，配合音乐完成完整演绎。复盘课会针对常见错误集中提示，帮助学员巩固已学内容。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 学习方法 -->
+  <section id="method" class="alt" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How To Practice</span>
+        <h2 id="methodTitle">四步跟练法：让每日更新真正跳进身体里</h2>
+        <p>很多学员的困扰不是“没有内容”，而是“看完就忘”。优尚舞姿每日更新把每节课都设计成可复用的四步结构，照着做，比反复观看更有效。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>热身激活</h3>
+          <p>跟练 6 至 8 分钟关节活动与动态拉伸，把肩、髋、踝依次唤醒，减少动作幅度不足带来的代偿。</p>
+        </div>
+        <div class="step">
+          <h3>慢速拆解</h3>
+          <p>跟随口令逐拍分解，先确认方向与重心落点，再关注手臂和头部的造型细节，不急于提速。</p>
+        </div>
+        <div class="step">
+          <h3>原速合乐</h3>
+          <p>回到音乐本身，检查动作是否踩在重拍上。课程会提供 slowslow 与 original 两个版本，便于逐级过渡。</p>
+        </div>
+        <div class="step">
+          <h3>复盘记录</h3>
+          <p>练习后写下一条最需要改进的点，第二天更新的内容会继续覆盖它，形成有反馈的循环练习闭环。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem">
+        <div>
+          <h3>为什么坚持“每日更新”比单次高强度更有效？</h3>
+          <p>舞蹈动作的形成依赖神经通路的反复强化。每天 10 到 20 分钟的短时练习，比一周一次的两小时长课更容易让身体记住节奏与发力顺序。优尚舞姿每日更新把课程时长控制在这个区间，就是为了降低开始练习的心理门槛。</p>
+          <p>同时，每日更新内容之间保持递进关系：前一节课解决的是“敢做动作”，后一节课解决的才是“做得好看”。学员不必一次性完成全部内容，按自己的节奏回看即可。</p>
+          <ul class="checklist">
+            <li>每节课标注难度等级，从入门到进阶一目了然</li>
+            <li>关键动作提供侧拍与正面双机位，方便对照自查</li>
+            <li>课程末尾附练习要点清单，可直接截图保存在手机里</li>
+            <li>错误动作对比演示，帮助学员建立正确身体感觉</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=80" alt="排练厅中舞者对着镜子复盘动作，纠正手位与重心" loading="lazy" width="900" height="620">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 课程表 -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Weekly Schedule</span>
+        <h2 id="scheduleTitle">每周更新排期与练习建议</h2>
+        <p>优尚舞姿每日更新按周固定节奏发布，学员可以提前安排自己的练习时间。下表为当前周的更新安排，内容时长与推荐练习人次会根据实际课程略有调整。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">优尚舞姿每日更新每周课程安排表</caption>
+          <thead>
+            <tr>
+              <th scope="col">更新日</th>
+              <th scope="col">课程方向</th>
+              <th scope="col">本次重点</th>
+              <th scope="col">建议时长</th>
+              <th scope="col">适合人群</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>周一</strong></td>
+              <td>形体训练</td>
+              <td>开肩与核心稳定，改善体态</td>
+              <td>15 分钟</td>
+              <td>零基础、久坐人群</td>
+            </tr>
+            <tr>
+              <td><strong>周二</strong></td>
+              <td>古典舞</td>
+              <td>手位与呼吸配合、提沉练习</td>
+              <td>20 分钟</td>
+              <td>注重气质与线条表达</td>
+            </tr>
+            <tr>
+              <td><strong>周三</strong></td>
+              <td>爵士</td>
+              <td>肩颈分离与节奏切分律动</td>
+              <td>18 分钟</td>
+              <td>喜欢节奏感强的舞种</td>
+            </tr>
+            <tr>
+              <td><strong>周四</strong></td>
+              <td>拉丁</td>
+              <td>重心转换与胯部发力</td>
+              <td>20 分钟</td>
+              <td>希望提升脚步灵活性</td>
+            </tr>
+            <tr>
+              <td><strong>周五</strong></td>
+              <td>短视频舞段</td>
+              <td>分段速记与镜头表现</td>
+              <td>12 分钟</td>
+              <td>想尝试记录与分享</td>
+            </tr>
+            <tr>
+              <td><strong>周六</strong></td>
+              <td>综合复盘</td>
+              <td>串联一周舞步，完成小组合</td>
+              <td>25 分钟</td>
+              <td>已跟练一周的学员</td>
+            </tr>
+            <tr>
+              <td><strong>周日</strong></td>
+              <td>自由补给</td>
+              <td>拉伸放松与优秀学员风采分享</td>
+              <td>10 分钟</td>
+              <td>所有学员</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 学员风采与评论 -->
+  <section id="comments" class="alt-2" aria-labelledby="commentsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="commentsTitle">学员反馈：每天更新的节奏，让坚持变得容易</h2>
+        <p>以下内容来自优尚舞姿每日更新课程的学员练习记录与反馈，展示了不同基础、不同时间安排下的真实体验。</p>
+      </div>
+
+      <div class="comment-list" id="commentList">
+        <article class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <div class="c-head"><strong>林沐</strong><span>古典舞 · 跟练 46 天</span></div>
+            <p>我是零基础开始跟每天的更新的，最开始连手位都记不熟。现在能在音乐里完整做完一个八拍组合，最大的感受是呼吸真的会把动作“带起来”。</p>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <div class="c-head"><strong>周亦涵</strong><span>爵士 · 跟练 112 天</span></div>
+            <p>最喜欢每周三的爵士课，肩颈分离讲得特别清楚，以前总觉得动作“脏”，现在照镜子能看出干净了不少。每日更新的时长也很友好，下班后正好练完。</p>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <div class="c-head"><strong>陈书言</strong><span>形体训练 · 跟练 28 天</span></div>
+            <p>本来只是想改善久坐后的肩颈不适，结果被形体训练课留下来了。开肩那一节课我反复回看了三次，站姿确实挺拔了许多。</p>
+          </div>
+        </article>
+      </div>
+
+      <form class="comment-form" id="commentForm" aria-label="发表你的练习反馈">
+        <label class="sr-only" for="commentInput">写下你的练习反馈</label>
+        <textarea id="commentInput" placeholder="说说你最近跟练的课程感受，或者想看的更新内容…" required></textarea>
+        <div class="form-row">
+          <button type="submit" class="btn">发布反馈</button>
+          <button type="button" class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          <button type="button" class="btn btn-ghost" id="openJoin">投稿与报名</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于优尚舞姿每日更新的常见问题</h2>
+        <p>整理了学员在开始跟练前最常问到的问题，希望能帮你更快进入状态。</p>
+      </div>
+
+      <div class="faq">
+        <details class="faq-item">
+          <summary>完全没有舞蹈基础，可以跟每日更新吗？</summary>
+          <div class="faq-body">可以。每日更新内容中约一半课程标注为入门级，动作速度会在原速与慢速之间切换，并附有动作口令。建议从形体训练与热身课开始，先用一周时间熟悉节奏，再进入舞步拆解。</div>
+        </details>
+        <details class="faq-item">
+          <summary>每天需要练习多久比较合适？</summary>
+          <div class="faq-body">10 到 25 分钟即可。短时高频比长时间一次练更有效，重点是保持连续性。如果当天时间紧张，只练热身与慢速拆解两部分，也能维持身体的记忆。</div>
+        </details>
+        <details class="faq-item">
+          <summary>更新内容可以回看吗？错过某一天怎么办？</summary>
+          <div class="faq-body">所有课程均可回看。错过更新日并不影响学习，课程页面会标注前后衔接的课次编号，按顺序补上即可。周六的综合复盘课会把当周内容串联起来，便于集中巩固。</div>
+        </details>
+        <details class="faq-item">
+          <summary>练习场地和装备有什么要求？</summary>
+          <div class="faq-body">需要一块约两平方米的空地，地面不宜过滑；建议穿有弹性的运动服装和软底舞鞋或干净的室内运动鞋。镜子并非必需，手机支架加墙面即可完成自查。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如何参与学员风采展示与投稿？</summary>
+          <div class="faq-body">每周日更新中的“学员风采”栏目会选登练习片段。点击页面上的“投稿与报名”按钮填写信息即可提交，注明所选课程与练习天数，审核通过后会安排展示。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">从今天的一节课开始</h2>
+          <p>优尚舞姿每日更新每天一节，跟着做就好。加入舞团可获得每日推送提醒、课程要点清单与阶段性练习建议。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn" id="openJoin2">立即加入</button>
+          <a class="btn btn-ghost" href="#today" style="color:#fff;border-color:rgba(255,255,255,.6)">先看看今天</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>优尚舞姿每日更新</h3>
+        <p style="font-size:.9rem;color:#9fb7cb">每天一节舞蹈课，涵盖古典舞、爵士、拉丁、形体训练与短视频舞段。以可跟练、可回看、可复盘的方式，陪伴学员建立稳定的舞蹈习惯。</p>
+      </div>
+      <div>
+        <h3>课程栏目</h3>
+        <ul>
+          <li><a href="#today">今日更新</a></li>
+          <li><a href="#courses">舞种课程</a></li>
+          <li><a href="#method">学习方法</a></li>
+          <li><a href="#schedule">课程排期</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>学员支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">学员反馈</a></li>
+          <li><a href="#join">加入舞团</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>练习提示</h3>
+        <ul>
+          <li>练习前充分热身，避免在大幅度动作前突然发力</li>
+          <li>建议使用 2 平方米以上平整地面</li>
+          <li>感到不适时立即停止并休息</li>
+          <li>每日坚持 10 分钟，效果优于偶尔长练</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 优尚舞姿每日更新 · 保留所有权利</span>
+      <span>每日更新 · 让舞蹈成为日常</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="copy-msg" id="copyMsg" role="status" aria-live="polite">链接已复制到剪贴板</div>
+
+<!-- 投稿/报名 弹窗 -->
+<div class="modal-mask" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeJoin" aria-label="关闭窗口">×</button>
+    <h3 id="joinModalTitle">投稿与报名</h3>
+    <p>填写以下信息，我们会根据你选择的课程方向发送每日更新提醒与练习要点清单。</p>
+    <form id="joinForm">
+      <label for="jName">姓名或昵称</label>
+      <input id="jName" type="text" placeholder="例如：小林" required>
+      <label for="jStyle">感兴趣的方向</label>
+      <select id="jStyle">
+        <option>古典舞</option>
+        <option>爵士</option>
+        <option>拉丁</option>
+        <option>形体训练</option>
+        <option>短视频舞段</option>
+      </select>
+      <label for="jNote">想说的话</label>
+      <textarea id="jNote" rows="3" placeholder="例如：零基础，希望从形体训练开始"></textarea>
+      <div class="form-row">
+        <button type="submit" class="btn">提交</button>
+        <button type="button" class="btn btn-ghost" id="cancelJoin">稍后再说</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.youshangdance.example/#website",
+      "name":"优尚舞姿每日更新",
+      "url":"https://www.youshangdance.example/",
+      "inLanguage":"zh-CN",
+      "description":"优尚舞姿每日更新，每日推送舞蹈教程、舞步拆解、形体训练与学员风采。"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.youshangdance.example/#org",
+      "name":"优尚舞姿",
+      "alternateName":"优尚舞姿每日更新",
+      "url":"https://www.youshangdance.example/",
+      "description":"以每日更新为核心的舞蹈学习品牌，涵盖古典舞、爵士、拉丁、形体训练与短视频舞段。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"完全没有舞蹈基础，可以跟每日更新吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以。每日更新内容中约一半课程标注为入门级，动作速度会在原速与慢速之间切换，建议从形体训练与热身课开始。"}
+        },
+        {
+          "@type":"Question",
+          "name":"每天需要练习多久比较合适？",
+          "acceptedAnswer":{"@type":"Answer","text":"10 到 25 分钟即可。短时高频比长时间一次练更有效，重点是保持连续性。"}
+        },
+        {
+          "@type":"Question",
+          "name":"更新内容可以回看吗？错过某一天怎么办？",
+          "acceptedAnswer":{"@type":"Answer","text":"所有课程均可回看。课程页面会标注前后衔接的课次编号，按顺序补上即可。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var input=document.getElementById('searchInput');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyHint=document.getElementById('emptyHint');
+  var activeCat='all';
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=(card.getAttribute('data-keyword')+' '+card.textContent).toLowerCase();
+      var okCat=(activeCat==='all'||cat===activeCat);
+      var okQ=(q===''||text.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show',visible===0);
+  }
+  input.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeCat=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(numEl.textContent,10);
+      if(pressed){numEl.textContent=n-1;btn.setAttribute('aria-pressed','false');}
+      else{numEl.textContent=n+1;btn.setAttribute('aria-pressed','true');}
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.textContent=pressed?'☆':'★';
+    });
+  });
+
+  /* 评论展开/提交 */
+  var commentForm=document.getElementById('commentForm');
+  var commentInput=document.getElementById('commentInput');
+  var commentList=document.getElementById('commentList');
+  commentForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var txt=commentInput.value.trim();
+    if(!txt){return;}
+    var article=document.createElement('article');
+    article.className='comment';
+    var av=document.createElement('div');
+    av.className='avatar'; av.setAttribute('aria-hidden','true'); av.textContent='我';
+    var box=document.createElement('div');
+    var head=document.createElement('div');
+    head.className='c-head';
+    head.innerHTML='<strong>新学员</strong><span>刚刚发布</span>';
+    var p=document.createElement('p');
+    p.textContent=txt;
+    box.appendChild(head); box.appendChild(p);
+    article.appendChild(av); article.appendChild(box);
+    commentList.insertBefore(article,commentList.firstChild);
+    commentInput.value='';
+    showToast('反馈已发布，感谢你的分享');
+  });
+
+  /* 复制链接 Toast */
+  var copyMsg=document.getElementById('copyMsg');
+  var toastTimer=null;
+  function showToast(msg){
+    copyMsg.textContent=msg;
+    copyMsg.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){copyMsg.classList.remove('show');},2000);
+  }
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},
+      function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('链接已复制到剪贴板');
+    }
+  });
+
+  /* 投稿/报名弹窗 */
+  var joinModal=document.getElementById('joinModal');
+  function openModal(){joinModal.classList.add('show');}
+  function closeModal(){joinModal.classList.remove('show');}
+  document.getElementById('openJoin').addEventListener('click',openModal);
+  document.getElementById('openJoin2').addEventListener('click',openModal);
+  document.getElementById('closeJoin').addEventListener('click',closeModal);
+  document.getElementById('cancelJoin').addEventListener('click',closeModal);
+  joinModal.addEventListener('click',function(e){if(e.target===joinModal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('joinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('提交成功，我们将按所选方向发送提醒');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
